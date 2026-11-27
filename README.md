@@ -1,6 +1,6 @@
 # ScreenAsk
 
-macOS menubar app: дэлгэцийн хэсгийг сонгоход Gemini монголоор тайлбарлана. Screen share (Zoom, Meet, Teams) үед хариулт танд харагдана, share хийсэн дүрсэнд гарахгүй.
+Дэлгэцийн хэсгийг сонгоход Gemini монголоор тайлбарлаж, ажлыг тань хөнгөвчилнө. macOS menubar app.
 
 ## Татах
 
